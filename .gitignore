@@ -1,0 +1,8 @@
+# Build artifacts
+*.o
+street_lighting
+street_lighting.exe
+
+# Generated test outputs
+output.txt
+*_out.txt
